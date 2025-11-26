@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ShoppingBag } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useCart } from '../context/CartContext';
+import userPhoto from '../assets/user_photo.png';
 
 const Navbar = () => {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -39,8 +40,13 @@ const Navbar = () => {
         <nav className={`fixed w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-white/95 backdrop-blur-sm py-4 shadow-lg' : 'bg-transparent py-6'}`}>
             <div className="container mx-auto px-4 md:px-8 flex justify-between items-center">
                 {/* Logo */}
-                <Link to="/" className={`text-2xl font-serif font-bold tracking-widest ${logoColor}`}>
-                    TIFFANY <span className="text-primary">JORDAN</span>
+                <Link to="/" className={`text-2xl font-serif font-bold tracking-widest flex items-center gap-4 ${logoColor}`}>
+                    <img
+                        src={userPhoto}
+                        alt="Tiffany Jordan"
+                        className="w-12 h-12 rounded-full border-2 border-white object-cover"
+                    />
+                    <span>TIFFANY <span className="text-primary">JORDAN</span></span>
                 </Link>
 
                 {/* Desktop Navigation */}

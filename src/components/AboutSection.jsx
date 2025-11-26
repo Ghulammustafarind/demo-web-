@@ -2,6 +2,8 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
+import userPhoto from '../assets/user_photo.png';
+
 const AboutSection = () => {
     return (
         <section id="about" className="py-20 bg-white text-secondary relative overflow-hidden">
@@ -18,7 +20,7 @@ const AboutSection = () => {
                     >
                         <div className="relative z-10 rounded-t-full overflow-hidden border-4 border-white shadow-2xl">
                             <img
-                                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                                src={userPhoto}
                                 alt="Dr. Tiffany K. Jordan"
                                 className="w-full h-auto object-cover"
                             />

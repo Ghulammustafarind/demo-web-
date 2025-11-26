@@ -1,0 +1,6 @@
+Server running on http://0.0.0.0:3000
+Connected to the SQLite database.
+Email Server is ready to take our messages
+2025-11-26T08:14:34.064Z - POST /api/activate
+Activation Email sent: <bf19efab-23a1-c282-d580-3cf92c622872@tiffanyjordanministries.org>
+Preview URL: false

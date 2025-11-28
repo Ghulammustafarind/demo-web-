@@ -54,14 +54,14 @@ const ActivateForm = () => {
                         viewport={{ once: true }}
                     >
                         <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">
-                            Activate Your <span className="text-primary">Breakthrough</span>
+                            Join the <span className="text-primary">peace movement</span>
                         </h2>
                         <p className="text-gray-300 text-lg leading-relaxed mb-8">
                             We believe that God wants to activate a new level of breakthrough in your life. Whether it&apos;s in your business, ministry, or personal walk, we want to stand in agreement with you.
                         </p>
                         <div className="flex items-center space-x-4">
                             <div className="w-12 h-1 bg-primary" />
-                            <span className="uppercase tracking-widest text-sm font-bold text-primary">Join the Movement</span>
+                            <span className="uppercase tracking-widest text-sm font-bold text-primary">Join the peace movement</span>
                         </div>
                     </motion.div>
 

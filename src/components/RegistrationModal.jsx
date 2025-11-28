@@ -67,7 +67,7 @@ const RegistrationModal = ({ isOpen, onClose, eventName }) => {
                 </head>
                 <body>
                     <div class="header">
-                        <div class="logo">Tiffany Jordan Ministries</div>
+                        <div class="logo">The Peace Experience</div>
                         <div class="title">Official Receipt</div>
                     </div>
                     <div class="details">
@@ -80,7 +80,7 @@ const RegistrationModal = ({ isOpen, onClose, eventName }) => {
                     </div>
                     <div class="footer">
                         <p>Thank you for registering! Please present this receipt at the event check-in.</p>
-                        <p>Tiffany Jordan Ministries | Pakistan</p>
+                        <p>The Peace Experience | Pakistan</p>
                     </div>
                     <button class="btn" onclick="window.print()">Print Receipt</button>
                 </body>

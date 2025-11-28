@@ -13,7 +13,7 @@ const Footer = () => {
                         &quot;P.S. Heaven is leaning over the balcony watching you read this.&quot;
                     </p>
                     <h2 className="text-3xl md:text-4xl font-serif font-bold mb-4">Don&apos;t Miss an Update!</h2>
-                    <p className="text-gray-400 mb-8">Subscribe to our mailing list to stay informed on the latest from Tiffany Jordan Ministries.</p>
+                    <p className="text-gray-400 mb-8">Subscribe to our mailing list to stay informed on the latest from The Peace Experience.</p>
                     <form
                         className="flex flex-col md:flex-row gap-4 max-w-lg mx-auto"
                         onSubmit={async (e) => {
@@ -64,7 +64,7 @@ const Footer = () => {
                     {/* Brand */}
                     <div className="col-span-1 md:col-span-2">
                         <a href="#" className="text-2xl font-serif font-bold tracking-wider block mb-6">
-                            <span className="text-primary">TIFFANY JORDAN</span> <span className="text-white">MINISTRIES</span>
+                            <span className="text-primary">The Peace</span> <span className="text-white">Experience</span>
                         </a>
                         <p className="text-gray-400 leading-relaxed max-w-sm mb-6">
                             Empowering believers to live by faith, possess the promises of God, and impact the world as Kingdom Ambassadors.
@@ -104,7 +104,7 @@ const Footer = () => {
                 </div>
 
                 <div className="text-center text-gray-600 text-sm">
-                    <p className="text-gray-400">&copy; {new Date().getFullYear()} Tiffany Jordan Ministries. All rights reserved.</p>
+                    <p className="text-gray-400">&copy; {new Date().getFullYear()} The Peace Experience. All rights reserved.</p>
                 </div>
             </div>
         </footer>

@@ -1,6 +1,6 @@
-# Tiffany Jordan Ministries Website
+# The Peace Experience Website
 
-This is the full stack website for Tiffany Jordan Ministries, built with React (Vite) and Express.js.
+This is the full stack website for The Peace Experience, built with React (Vite) and Express.js.
 
 ## Prerequisites
 

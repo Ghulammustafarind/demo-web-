@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import userPhoto from '../assets/user_photo.png';
+import heroBg from '../assets/peace_red.jpg';
 
 const Hero = () => {
     return (
@@ -11,7 +12,7 @@ const Hero = () => {
             {/* Background Image Placeholder - Replace with actual image later */}
             <div
                 className="absolute inset-0 bg-cover bg-center opacity-50"
-                style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1544427920-c49ccfb85579?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80")' }}
+                style={{ backgroundImage: `url(${heroBg})` }}
             />
 
             <div className="relative z-20 container mx-auto px-4 text-center text-white">
@@ -23,8 +24,8 @@ const Hero = () => {
                     <h2 className="text-primary text-lg md:text-xl uppercase tracking-[0.3em] mb-4 font-medium">
                         Prophetic • Apostolic • Unapologetic
                     </h2>
-                    <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-bold mb-6 leading-tight">
-                        Unlock Your <br className="md:hidden" /> Kingdom Mandate
+                    <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold mb-6 leading-tight uppercase">
+                        CULTIVATING KINGDOM THINKERS
                     </h1>
                     <p className="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light leading-relaxed">
                         Stop waiting for permission. Step into the supernatural authority that has been yours all along.

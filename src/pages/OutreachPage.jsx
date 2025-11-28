@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import outreachImage from '../assets/peace_beret.jpg';
 
 const OutreachPage = () => {
     const [formData, setFormData] = useState({
@@ -78,7 +79,7 @@ const OutreachPage = () => {
                             & MISSIONS
                         </h1>
                         <p className="text-gray-500 text-lg md:text-xl max-w-2xl mx-auto mb-12">
-                            Support Tiffany Jordan Ministries as we take the Gospel throughout the world.
+                            Support The Peace Experience as we take the Gospel throughout the world.
                         </p>
 
                         <div className="flex flex-wrap justify-center gap-4">
@@ -107,8 +108,8 @@ const OutreachPage = () => {
                             className="md:w-1/2"
                         >
                             <img
-                                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
-                                alt="Tiffany Jordan"
+                                src={outreachImage}
+                                alt="The Peace Experience"
                                 className="w-full h-auto rounded-lg shadow-xl"
                             />
                         </motion.div>
@@ -124,7 +125,7 @@ const OutreachPage = () => {
                             <p className="text-gray-500 font-bold mb-8 uppercase tracking-widest">Mark 16:15</p>
 
                             <p className="text-gray-600 leading-relaxed text-lg text-left">
-                                Tiffany Jordan Ministries has answered the call to take the Gospel of Jesus Christ to the four corners of the Earth. The TJM ministry team responds to the needs of diverse populations through healing and deliverance crusades, revival meetings, and preaching and teaching the gospel worldwide. The team also provides training and equipping solutions to leaders and their teams to strengthen the effectiveness of their ministry efforts. TJM desires to demonstrate being the hands and feet of Jesus on the earth. We endeavor to feed the hungry, provide clothing, shelter and support where God leads us.
+                                The Peace Experience has answered the call to take the Gospel of Jesus Christ to the four corners of the Earth. The ministry team responds to the needs of diverse populations through healing and deliverance crusades, revival meetings, and preaching and teaching the gospel worldwide. The team also provides training and equipping solutions to leaders and their teams to strengthen the effectiveness of their ministry efforts. We desire to demonstrate being the hands and feet of Jesus on the earth. We endeavor to feed the hungry, provide clothing, shelter and support where God leads us.
                             </p>
                         </motion.div>
                     </div>
@@ -204,7 +205,7 @@ const OutreachPage = () => {
                     <div className="grid md:grid-cols-2 gap-12 mb-16">
                         <div>
                             <p className="text-gray-300 leading-relaxed mb-8">
-                                Tiffany Jordan Ministries leads global outreach efforts with a strong focus on impacting women, children, and the underprivileged, including teen/single moms, small businesses, and entrepreneurs.
+                                The Peace Experience leads global outreach efforts with a strong focus on impacting women, children, and the underprivileged, including teen/single moms, small businesses, and entrepreneurs.
                             </p>
 
                             <h3 className="text-xl font-bold text-white border-b border-primary inline-block mb-6 pb-1">General Volunteer Opportunities</h3>
@@ -223,7 +224,7 @@ const OutreachPage = () => {
 
                         <div>
                             <p className="text-gray-300 leading-relaxed mb-8">
-                                Since 2008, TJM has reached thousands by means of food and clothing drives, back-to-school giveaways, literacy training, and more.
+                                Since 2008, The Peace Experience has reached thousands by means of food and clothing drives, back-to-school giveaways, literacy training, and more.
                             </p>
 
                             <h3 className="text-xl font-bold text-white border-b border-primary inline-block mb-6 pb-1">Event Volunteer Opportunities</h3>

@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
-import userPhoto from '../assets/user_photo.png';
+import userPhoto from '../assets/peace_pink_blazer.jpg';
 
 const AboutSection = () => {
     return (
@@ -21,13 +21,13 @@ const AboutSection = () => {
                         <div className="relative z-10 rounded-t-full overflow-hidden border-4 border-white shadow-2xl">
                             <img
                                 src={userPhoto}
-                                alt="Dr. Tiffany K. Jordan"
+                                alt="Peace Udechukwu Ezeka"
                                 className="w-full h-auto object-cover"
                             />
                         </div>
                         {/* Curved Text Decoration Placeholder */}
                         <div className="absolute top-10 -right-10 text-secondary font-bold tracking-widest uppercase transform rotate-90 origin-left hidden md:block">
-                            Dr. Tiffany K. Jordan
+                            Peace Udechukwu Ezeka
                         </div>
                     </motion.div>
 
@@ -46,7 +46,7 @@ const AboutSection = () => {
                             FOUNDER
                         </h2>
                         <p className="text-gray-500 text-lg leading-relaxed mb-6">
-                            Dr. Tiffany K. Jordan is a prophetic advisor and coach, intercessor, entrepreneur, and apostolic visionary leader. For more than a decade, she has catapulted business leaders and organizations across the globe into greater positions of influence, productivity, and profitability by teaching them how to align with purpose and hear the voice of God.
+                            Peace Udechukwu Ezeka is a professional, pastor, frontline soldier and has the purpose of cultivation kingdom thinkers. For more than a decade, she has catapulted business leaders and organizations across the globe into greater positions of influence, productivity, and profitability by teaching them how to align with purpose and hear the voice of God.
                         </p>
 
                         <Link to="/about" className="inline-block bg-primary text-secondary px-8 py-3 font-bold uppercase tracking-widest hover:bg-secondary hover:text-white transition-all duration-300 rounded">

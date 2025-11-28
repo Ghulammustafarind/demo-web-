@@ -182,9 +182,9 @@ app.post('/api/newsletter', (req, res) => {
         // Send Welcome Email
         if (transporter) {
             const mailOptions = {
-                from: '"Tiffany Jordan Ministries" <info@tiffanyjordanministries.org>',
+                from: '"The Peace Experience" <info@tiffanyjordanministries.org>',
                 to: email,
-                subject: 'Welcome to Tiffany Jordan Ministries!',
+                subject: 'Welcome to The Peace Experience!',
                 text: 'Thank you for subscribing to our newsletter. We are excited to have you with us! Stay tuned for updates.',
                 html: `
                     <div style="font-family: Arial, sans-serif; color: #333;">
@@ -193,7 +193,7 @@ app.post('/api/newsletter', (req, res) => {
                         <p>We are excited to have you with us! Stay tuned for updates on events, resources, and more.</p>
                         <br>
                         <p>Blessings,</p>
-                        <p><strong>Tiffany Jordan Ministries Team</strong></p>
+                        <p><strong>The Peace Experience Team</strong></p>
                     </div>
                 `
             };
@@ -276,7 +276,7 @@ app.post('/api/activate', (req, res) => {
         // Send Activation Email
         if (transporter) {
             const mailOptions = {
-                from: '"Tiffany Jordan Ministries" <info@tiffanyjordanministries.org>',
+                from: '"The Peace Experience" <info@tiffanyjordanministries.org>',
                 to: email,
                 subject: 'Breakthrough Activation Received',
                 text: `Dear ${name}, We have received your activation request for ${area}. We are standing in agreement with you!`,
@@ -288,7 +288,7 @@ app.post('/api/activate', (req, res) => {
                         <p>We are standing in agreement with you for a mighty move of God in this area of your life.</p>
                         <br>
                         <p>Blessings,</p>
-                        <p><strong>Tiffany Jordan Ministries Team</strong></p>
+                        <p><strong>The Peace Experience Team</strong></p>
                     </div>
                 `
             };

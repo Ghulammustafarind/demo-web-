@@ -47,7 +47,7 @@ const ResourcesSection = () => {
                     <h2 className="text-4xl md:text-5xl font-serif font-bold mb-4 text-primary">
                         TO BUILD YOU UP
                     </h2>
-                    <p className="text-gray-500">Books, digital trainings, and more for the trailblazers and world changers</p>
+                    <p className="text-gray-500">Buy copies of books written by Peace Udechukwu Ezeka, the "Love yourself, touch of Ankara T-shirts and clothing brand".</p>
                     <div className="mt-8">
                         <Link
                             to="/store"

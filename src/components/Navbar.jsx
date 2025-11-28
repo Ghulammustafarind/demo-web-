@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ShoppingBag } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useCart } from '../context/CartContext';
-import userPhoto from '../assets/user_photo.png';
+import userPhoto from '../assets/peace_pink_blazer.jpg';
 
 const Navbar = () => {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -43,10 +43,10 @@ const Navbar = () => {
                 <Link to="/" className={`text-2xl font-serif font-bold tracking-widest flex items-center gap-4 ${logoColor}`}>
                     <img
                         src={userPhoto}
-                        alt="Tiffany Jordan"
+                        alt="The Peace Experience"
                         className="w-12 h-12 rounded-full border-2 border-white object-cover"
                     />
-                    <span>TIFFANY <span className="text-primary">JORDAN</span></span>
+                    <span>The Peace <span className="text-primary">Experience</span></span>
                 </Link>
 
                 {/* Desktop Navigation */}

@@ -100,7 +100,7 @@ const PartnerPage = () => {
 
                     <div className="mt-12 text-center text-gray-500 text-sm leading-relaxed max-w-3xl mx-auto">
                         <p className="mb-4">
-                            As a partner of Tiffany Jordan Ministries (TJM), you are helping take the gospel to the world. Your partnership helps us advance the Kingdom of God by winning souls, setting the captives free, equipping the Body of Christ, and bringing transformation to God’s people to have dominion in their sphere of influence.
+                            Donate to the Peace Experience in their global movements and humanitarian work in America and Africa. Helping the kingdom in diverse ways including sponsoring educational in marginalized countries and supporting girls and God's children globally in need of clean water, access to education, trainings, and good shelters.
                         </p>
                         <p>
                             The same anointing and divine favor that is upon the ministry will flow to you as you help us to fulfill the vision that God has given.

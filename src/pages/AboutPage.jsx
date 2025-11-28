@@ -17,7 +17,7 @@ const AboutPage = () => {
 
                     <div className="prose prose-lg prose-invert mx-auto">
                         <p className="text-gray-600 leading-relaxed mb-6">
-                            Tiffany Jordan Ministries is dedicated to empowering individuals to walk in their divine purpose. Through teaching, preaching, and demonstration of the Spirit, we believe in equipping the saints for the work of the ministry. Our mission is to see lives transformed by the power of God&apos;s Word and His Spirit.
+                            The Peace Experience is dedicated to empowering individuals to walk in their divine purpose. Through teaching, preaching, and demonstration of the Spirit, we believe in equipping the saints for the work of the ministry. Our mission is to see lives transformed by the power of God&apos;s Word and His Spirit.
                         </p>
                         <p className="mb-6">
                             We are not just a ministry; we are a mandate. We believe in the unadulterated power of the Gospel to save, heal, and deliver. We have seen the impossible bow to the name of Jesus. We have seen gold dust in Walmart parking lots, cancer dissolve in worship, and prodigals run home.

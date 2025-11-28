@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ShoppingBag, Heart, Search } from 'lucide-react';
+import storeHeroImage from '../assets/peace_traditional.jpg';
 
 const products = [
     {
@@ -74,7 +75,7 @@ const StorePage = () => {
                 </div>
                 <div className="md:w-1/2 h-[600px] relative overflow-hidden">
                     <img
-                        src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        src={storeHeroImage}
                         alt="Just Pray Store Model"
                         className="w-full h-full object-cover"
                     />

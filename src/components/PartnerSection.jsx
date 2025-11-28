@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import partnerImage from '../assets/peace_checkered.jpg';
 
 const PartnerSection = () => {
     return (
@@ -21,7 +22,7 @@ const PartnerSection = () => {
                             A PARTNER
                         </h2>
                         <p className="text-gray-300 text-lg leading-relaxed mb-8">
-                            Donate to Tiffany Jordan Ministries today to help advance the Kingdom of God As you sow into Tiffany Jordan Ministries (TJM), you are helping take the gospel to the world. Your partnership helps us advance the Kingdom of God through:
+                            Donate to the Peace Experience in their global movements and humanitarian work in America and Africa. Helping the kingdom in diverse ways including sponsoring educational in marginalized countries and supporting girls and God's children globally in need of clean water, access to education, trainings, and good shelters.
                         </p>
 
                         <ul className="space-y-3 mb-10 text-gray-300">
@@ -45,7 +46,7 @@ const PartnerSection = () => {
                 {/* Image Side */}
                 <div className="md:w-1/2 relative min-h-[500px]">
                     <img
-                        src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        src={partnerImage}
                         alt="Partner with us"
                         className="absolute inset-0 w-full h-full object-cover grayscale"
                     />

@@ -14,7 +14,7 @@ const PaymentPage = () => {
                     <h2 className="text-5xl md:text-6xl font-serif font-bold text-secondary mb-2">WAYS TO</h2>
                     <h2 className="text-5xl md:text-6xl font-serif font-bold text-primary mb-8">DONATE</h2>
                     <p className="text-gray-600 max-w-3xl mx-auto text-lg leading-relaxed">
-                        Thank you for your generous donation to Tiffany Jordan Ministries! Donations can be made online via Pushpay, by mobile via text-to-give, by mail, by CashApp, and through Amazon Smile.
+                        Thank you for your generous donation to The Peace Experience! Donations can be made online via Pushpay, by mobile via text-to-give, by mail, by CashApp, and through Amazon Smile.
                     </p>
                 </motion.div>
 
@@ -35,21 +35,21 @@ const PaymentPage = () => {
                             <div>
                                 <h4 className="text-primary font-bold uppercase tracking-widest mb-2">VIA PAYPAL</h4>
                                 <p className="text-gray-500 text-sm">
-                                    Click <a href="#" className="text-primary font-bold italic hover:underline">here</a> to make a one time or recurring payment to Tiffany Jordan Ministries.
+                                    Click <a href="#" className="text-primary font-bold italic hover:underline">here</a> to make a one time or recurring payment to The Peace Experience.
                                 </p>
                             </div>
 
                             <div>
                                 <h4 className="text-primary font-bold uppercase tracking-widest mb-2">VIA PUSHPAY</h4>
                                 <p className="text-gray-500 text-sm">
-                                    Click <a href="#" className="text-primary font-bold italic hover:underline">here</a> to make a one time or recurring payment to Tiffany Jordan Ministries.
+                                    Click <a href="#" className="text-primary font-bold italic hover:underline">here</a> to make a one time or recurring payment to The Peace Experience.
                                 </p>
                             </div>
 
                             <div>
                                 <h4 className="text-primary font-bold uppercase tracking-widest mb-2">VIA AMAZON</h4>
                                 <p className="text-gray-500 text-sm">
-                                    Click <a href="#" className="text-primary font-bold italic hover:underline">here</a> to make a one time to Tiffany Jordan Ministries via Amazon&apos;s charity initiative entitled Amazon Smile.
+                                    Click <a href="#" className="text-primary font-bold italic hover:underline">here</a> to make a one time to The Peace Experience via Amazon&apos;s charity initiative entitled Amazon Smile.
                                 </p>
                             </div>
                         </div>
@@ -70,7 +70,7 @@ const PaymentPage = () => {
                         <div className="w-full max-w-sm">
                             <h4 className="text-primary font-bold uppercase tracking-widest mb-4">ADDRESS AND MAIL YOUR CHECK TO:</h4>
                             <div className="text-gray-500 leading-relaxed mb-8">
-                                <p>Tiffany Jordan Ministries</p>
+                                <p>The Peace Experience</p>
                                 <p>380 E. St. Charles Road, #231</p>
                                 <p>Lombard, IL 60148</p>
                             </div>
